@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://kubapythonmaster.github.io/tip-top-web/sitemap.xml
